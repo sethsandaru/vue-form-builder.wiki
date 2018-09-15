@@ -1,4 +1,5 @@
 - Home
 - Form Builder Template
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-Template---Introduction)
-   - Terms
+   - How to implement?
+   - How to config?
