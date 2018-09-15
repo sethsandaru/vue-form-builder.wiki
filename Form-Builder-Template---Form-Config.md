@@ -8,12 +8,14 @@ I'll show you all the configurations in this topic :D
 
 - To add a new section, you can click the button `Add Section`, a new section will appear below all existed sections.
 - To remove a section, you can click the `X Remove Section`, if your section currently is blank (no rows), the section will be deleted, otherwise an error message will appear.
+- Section can be sort-able too, you can change your section order by drag it up or down like this:
+![Sort section](https://i.imgur.com/FtWINvE.gif)
 
 ### Section Config
 We can config for some special case for a section, including:
 - Section Client Key
 - Turn on/off Dynamic Form
-    - If on, set Min and Max instance for Dynamic Form.
+    - If on, you can set Min and Max instance for Dynamic Form.
 
 #### Section Client Key
 Is the key of the property for a section when we get form values in Form Builder GUI. By the default, Form Builder Template will create a default unique key. This will **affect** to your Form Builder GUI.
@@ -42,7 +44,9 @@ Configurable:
 - Max instance: the maximum instance that can be created.
 
 ## Rows
-You don't need to config anything for row, rows only there to let you drag & drop your control into a specific row.
+You don't need to config anything for row, rows only there to let you drag & drop your control into a specific row.   
+But you can change the row order if you want, just drag it and move it up or down like this:    
+![Sort row](https://i.imgur.com/ocQdsN8.gif)
 
 ## Control
 
@@ -50,18 +54,25 @@ You don't need to config anything for row, rows only there to let you drag & dro
 - Look for a control in right sidebar
 - Drag it and drop in specific row in a section.
 - Your control will be added into that row.
-(Pic later)
+![img](https://i.imgur.com/Ofmc6Hi.gif)
 
 ### Remove control out of a row
 - Drag the control from a row
 - Drop it in the sidebar
 - Your control will be removed.
-(Pic later)
+![img](https://i.imgur.com/8Ef6jw6.gif)
+
+### Change control order
+You can change control order in a row too, just simply drag it and move it like this:    
+![img](https://i.imgur.com/FjzGlUz.gif)
 
 ### Config control
 - Double click an added control
 - The config control in the right sidebar will appear
 - You can config by your choice
+![img](https://i.imgur.com/NaLipQW.gif)
+
+I'll walkthrough all the things that you can config for a specific control below here :D
 
 #### Control Name
 The name of the field (`input[name='control_name']`) will be rendered, also it will be the key name when we get form values in Form Builder GUI
@@ -88,3 +99,31 @@ The default value for your control if there's no value yet.
 
 #### Control label
 The label of your control
+
+#### Read only
+If you checked this, the Form GUI will render as a read-only control for you.
+
+#### Text Input - Multiline
+If you checked this, the Form GUI will render a `textarea` and allow user to input multi-line value instead of input single line.
+
+#### Number Input - Integer Only
+If you checked this, the Number GUI can only input as an integer number only.
+
+#### Number Input - Decimal Places
+You can only config this field if the Integer Only is not checked. You can config the decimal place, example:    
+Decimal place: 2    
+Value: 1.22    
+
+#### Date Picker - Current Date
+The Form GUI will help you input the current date if this option is checked.    
+Note: if default value available, the current date will be override.
+
+#### Time Picker - Current Time
+The Form GUI will help you input the current time if this option is checked.     
+Note: if default value available, the current time will be override.
+
+#### Select Option - Multiple Select
+If this option is checked, the select control will allow user select many option as they want (multiple select)
+
+#### Select Option - Data Source
+The data source for select control, you need to define it.   
