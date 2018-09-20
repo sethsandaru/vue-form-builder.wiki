@@ -4,6 +4,6 @@
    - [How to implement?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-Template---Implementation)
    - [How to config your form?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-Template---Form-Config)
 - Form Builder GUI
-   - Introduction
-   - How to implement?
-   - Tips & Tricks
+   - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Introduction)
+   - [How to implement?]()
+   - [Tips & Tricks]()
