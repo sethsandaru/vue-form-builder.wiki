@@ -5,5 +5,5 @@
    - [How to config your form?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-Template---Form-Config)
 - Form Builder GUI
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Introduction)
-   - [How to implement?]()
+   - [How to implement?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Implementation)
    - [Tips & Tricks]()
