@@ -127,3 +127,6 @@ If this option is checked, the select control will allow user select many option
 
 #### Select Option - Data Source
 The data source for select control, you need to define it.   
+
+## Notes
+- Please use the Preview mode to preview & test your form for the best experience. Test directly in the Form Builder Template may not have a best experience for you :D.
