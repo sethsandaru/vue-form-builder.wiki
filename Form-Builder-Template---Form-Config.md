@@ -125,8 +125,31 @@ Note: if default value available, the current time will be override.
 #### Select Option - Multiple Select
 If this option is checked, the select control will allow user select many option as they want (multiple select)
 
-#### Select Option - Data Source
+#### Select Option - Static Data Source
 The data source for select control, you need to define it.   
+
+#### Select Option - Ajax Data Source
+URL that contains data source for the select control. The data response must be return as JSON with these following structure:
+1/ Value = Text - Array of string
+```javascript
+['hello', 'world', 'seth', 'phat', ...]
+```
+
+2/ Value and text - Array of objects
+```javascript
+[
+    {
+        id: 1,
+        text: "Phat Tran",
+    },
+    {
+        id: 2,
+        text: "Seth Phat",
+    },
+    ...
+]
+```
 
 ## Notes
 - Please use the Preview mode to preview & test your form for the best experience. Test directly in the Form Builder Template may not have a best experience for you :D.
+- For the Ajax Source of Select Option, you should make sure that the CORS of your server are allow the Ajax Request, in order to let the Ajax Request preflight work perfectly.
