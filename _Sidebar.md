@@ -8,6 +8,6 @@
    - [How to implement?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Implementation)
    - [Tips & Tricks]()
 - Hooks
-   - [Introduction]()
+   - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Hooks---Introduction)
    - [Template Hooks]()
    - [GUI Hooks]()
