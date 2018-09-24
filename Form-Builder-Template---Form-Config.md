@@ -118,9 +118,30 @@ Value: 1.22
 The Form GUI will help you input the current date if this option is checked.    
 Note: if default value available, the current date will be override.
 
+#### Date Picker - Date Format
+Available date format you can choose:
+```php
+    'dd/mm/yy' // 22/09/2018
+    'dd-mm-yy' // 22-09-2018
+    'mm/dd/yy' // 09/22/2018
+    'mm-dd-yy' // 09-22-2018
+    'yy/mm/dd' // 2018/09/22
+    'yy-mm-dd' // 2018-09-22
+```
+Note: ``yy`` stand for YYYY (4 number of year) by Date Format of Date Picker - Jquery UI.
+
 #### Time Picker - Current Time
 The Form GUI will help you input the current time if this option is checked.     
 Note: if default value available, the current time will be override.
+
+#### Time Picker - Time Format
+Available time format you can choose:
+```php
+    'H:m' // 22:1
+    'HH:mm' // 03:04
+    'h:m p' // 11:4 AM
+    'hh:mm p' // 09:09 PM
+```
 
 #### Select Option - Multiple Select
 If this option is checked, the select control will allow user select many option as they want (multiple select)
