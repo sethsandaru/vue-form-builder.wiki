@@ -11,4 +11,4 @@
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Hooks---Introduction)
    - [Template Hooks](https://github.com/sethsandaru/vue-form-builder/wiki/Template-Hooks)
    - [GUI Hooks]()
-- [Tip & Tricks]()
+- [Tip & Tricks](https://github.com/sethsandaru/vue-form-builder/wiki/Tips-&-Trick)
