@@ -7,4 +7,7 @@ I'll show you all the information about this library.
 3. Hooks
 4. Tips & Tricks
 
+Notes:
+- From the version 1.2.0 to above, I don't import bootstrap 4 stylesheet into the bundle, you should include your own bootstrap 4 stylesheet in order to get both of GUI & Template working normally.
+
 Please choose a topic in the right sidebar :D
