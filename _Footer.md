@@ -1,0 +1,1 @@
+Copyright &copy; by Seth Phat aka Phat Tran Minh - [http://sethphat.com](http://sethphat.com)
