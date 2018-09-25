@@ -6,7 +6,7 @@
 - Form Builder GUI
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Introduction)
    - [How to implement?](https://github.com/sethsandaru/vue-form-builder/wiki/Form-Builder-GUI---Implementation)
-   - [Tips & Tricks]()
+   - [APIs]()
 - Hooks
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Hooks---Introduction)
    - [Template Hooks](https://github.com/sethsandaru/vue-form-builder/wiki/Template-Hooks)
