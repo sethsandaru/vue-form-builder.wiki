@@ -9,5 +9,5 @@
    - [Tips & Tricks]()
 - Hooks
    - [Introduction](https://github.com/sethsandaru/vue-form-builder/wiki/Hooks---Introduction)
-   - [Template Hooks]()
+   - [Template Hooks](https://github.com/sethsandaru/vue-form-builder/wiki/Template-Hooks)
    - [GUI Hooks]()
