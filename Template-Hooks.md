@@ -1,7 +1,7 @@
 ## How to define hooks for Form Builder Template
 Pass into the `options` property:
 ```php
-<form-builder v-if="template" type="template" v-model="formData" :options="formBuilderOptions"></form-builder>
+<form-builder type="template" v-model="formData" :options="formBuilderOptions"></form-builder>
 ```
 With your option hooks like this:
 ```javascript
