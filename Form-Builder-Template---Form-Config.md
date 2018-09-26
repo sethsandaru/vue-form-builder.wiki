@@ -36,6 +36,10 @@ For example when we get form values in Form Builder GUI, have a section has a ke
     ]
 }
 ```
+#### Section Label Position (Version 1.3.0 above)
+Available Position: Horizontal, Vertical. Demo:    
+![label position section](https://i.imgur.com/6QCm4VI.png)     
+
 #### Dynamic Form
 If you turn this on, your section will be a default template for dynamic form. Dynamic form will depend on that template to clone a new form. With dynamic form you can add/remove form by you want. This will **affect** to your Form Builder GUI.
 
@@ -73,6 +77,10 @@ You can change control order in a row too, just simply drag it and move it like 
 ![img](https://i.imgur.com/NaLipQW.gif)
 
 I'll walkthrough all the things that you can config for a specific control below here :D
+
+#### Control Label
+All controls always have a label, you can config text for that label.     
+(Version 1.3.0 above) You can able to styling the label text (bold, italic, underline) if you want.
 
 #### Control Name
 The name of the field (`input[name='control_name']`) will be rendered, also it will be the key name when we get form values in Form Builder GUI
