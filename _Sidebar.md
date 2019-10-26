@@ -12,3 +12,4 @@
    - [Template Hooks](https://github.com/sethsandaru/vue-form-builder/wiki/Template-Hooks)
    - [GUI Hooks](https://github.com/sethsandaru/vue-form-builder/wiki/GUI-Hooks)
 - [Tip & Tricks](https://github.com/sethsandaru/vue-form-builder/wiki/Tips-&-Trick)
+- [Extensible - Custom Controls](https://github.com/sethsandaru/vue-form-builder/wiki/Extend-a-new-Control)
